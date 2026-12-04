@@ -231,7 +231,7 @@ export const certifications = [
 export const codingProfiles = [
   {
     platform: 'LeetCode',
-    stats: 'Solved 100+ Problems | Global Rank - 1,591,391',
+    stats: 'Solved 130+ Problems | Global Rank - 1,306,001',
     url: 'https://leetcode.com/u/Pavan_E_R/'
   },
   {
@@ -267,6 +267,6 @@ export const activities = [
 
 export const stats = [
   { label: 'Skill Rack Problems', value: 620, suffix: '+' },
-  { label: 'LeetCode Problems', value: 100, suffix: '+' },
+  { label: 'LeetCode Problems', value: 130, suffix: '+' },
   { label: 'CodeChef Problems', value: 55, suffix: '+' }
 ]
