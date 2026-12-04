@@ -7,7 +7,7 @@ export const personal = {
   email: 'pavaner2007@gmail.com',
   linkedin: 'https://www.linkedin.com/in/pavan-e-r-969616327/',
   github: 'https://github.com/pavaner2007',
-  resume: '/Pavan_Resume_removed.pdf',
+  resume: '/24AM023-Pavan%20E%20R.pdf',
   objective:
     "Aspiring Full Stack Developer and Machine Learning Engineer pursuing a Bachelor's degree in Engineering, with a strong foundation in software development, data structures, and AI/ML technologies. Passionate about designing scalable web applications and intelligent systems that solve real-world problems.",
   summary:
